@@ -1,0 +1,9 @@
+x , y = input().split()
+x = int(x)
+y = int(y)
+sum = x + y
+print(x , "+" , y , "=" , sum)
+product = x * y
+print(x , "*" , y , "=" , product)
+diff = x - y
+print(x , "-" , y , "=" , diff)

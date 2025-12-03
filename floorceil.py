@@ -1,0 +1,9 @@
+a,b = input().split()
+a=int(a)
+b=int(b)
+floor = a//b
+ceil = (a + b - 1) // b
+round = (2 * a + b) // (2 * b)
+print("floor" , a,"/",b, "=" , floor)
+print("ceil" , a,"/",b, "=" , ceil)
+print("round" , a,"/",b, "=" , round)
